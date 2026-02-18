@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="container">
+  <div class="header">
+    <h1>Simulador de Orçamento</h1>
+    <div class="brand">MapMix</div>
+    <p class="subtitle">Assistência Técnica de Celulares</p>
+  </div>
+
+  <div class="input-group">
+    <label for="nomeCliente">Nome do Cliente</label>
+    <input type="text" id="nomeCliente" placeholder="Nome completo do cliente..." autocomplete="off">
+  </div>
+
+  <div class="input-group">
+    <label for="dataOrcamento">Data</label>
+    <input type="text" id="dataOrcamento" placeholder="DD/MM/AAAA" maxlength="10" autocomplete="off" inputmode="numeric">
+  </div>
+
+  <div class="input-group">
+    <label for="horarioEntrada">Horário de Entrega do Aparelho</label>
+    <input type="text" id="horarioEntrada" placeholder="HH:MM" maxlength="5" autocomplete="off" inputmode="numeric">
+    <div id="previsaoEntrega" class="entrega-box" style="display:none;"></div>
+  </div>
+
+  <div class="input-group">
+    <label for="modelo">Modelo do Celular</label>
+    <input type="text" id="modelo" placeholder="Ex: iPhone 13, Samsung Galaxy S21..." autocomplete="off">
+  </div>
+
+  <!-- TELA -->
+  <div class="service-card">
+    <div class="service-header">
+      <span class="service-name">🔧 Troca de Tela</span>
+    </div>
+    <div class="input-group" style="margin-bottom: 0;">
+      <label for="custoTela">Custo da Tela (R$)</label>
+      <input type="number" id="custoTela" placeholder="0,00" step="0.01" min="0">
+    </div>
+    <div class="price-row">
+      <div class="price-block">
+        <div class="price-block-label avista">À Vista</div>
+        <div class="price-block-value avista" id="telaAvista">R$ 0,00</div>
+      </div>
+      <div class="price-block">
+        <div class="price-block-label aprazo">À Prazo</div>
+        <div class="price-block-value aprazo" id="telaPrazo">R$ 0,00</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BATERIA -->
+  <div class="service-card battery">
+    <div class="service-header">
+      <span class="service-name">🔋 Troca de Bateria</span>
+    </div>
+    <div class="input-group" style="margin-bottom: 0;">
+      <label for="custoBateria">Custo da Bateria (R$)</label>
+      <input type="number" id="custoBateria" placeholder="0,00" step="0.01" min="0">
+    </div>
+    <div class="price-display">
+      <span class="price-label">Valor de Venda:</span>
+      <span class="price-value" id="precoBateria">R$ 0,00</span>
+    </div>
+  </div>
+
+  <!-- CONECTOR TIPO C -->
+  <div class="service-card connector-c">
+    <div class="service-header">
+      <span class="service-name">🔌 Conserto de Conector Tipo C</span>
+    </div>
+    <div class="input-group" style="margin-bottom: 0;">
+      <label for="custoConectorC">Custo do Conector (R$)</label>
+      <input type="number" id="custoConectorC" placeholder="0,00" step="0.01" min="0">
+    </div>
+    <div class="price-display">
+      <span class="price-label">Valor de Venda:</span>
+      <span class="price-value" id="precoConectorC">R$ 0,00</span>
+    </div>
+    <div class="obs">⚠️ Orçamento somente para peças acima de R$ 35,00. Abaixo desse valor, preço de tabela: <strong>R$ 130,00</strong>.</div>
+  </div>
+
+  <!-- CONECTOR V8 -->
+  <div class="service-card connector-v8">
+    <div class="service-header">
+      <span class="service-name">🔌 Conserto de Conector V8</span>
+    </div>
+    <div class="input-group" style="margin-bottom: 0;">
+      <label for="custoConectorV8">Custo do Conector (R$)</label>
+      <input type="number" id="custoConectorV8" placeholder="0,00" step="0.01" min="0">
+    </div>
+    <div class="price-display">
+      <span class="price-label">Valor de Venda:</span>
+      <span class="price-value" id="precoConectorV8">R$ 0,00</span>
+    </div>
+    <div class="obs">⚠️ Orçamento somente para peças acima de R$ 35,00. Abaixo desse valor, preço de tabela: <strong>R$ 110,00</strong>.</div>
+  </div>
+
+  <!-- CONECTOR IPHONE -->
+  <div class="service-card connector-iphone">
+    <div class="service-header">
+      <span class="service-name">🍎 Conserto de Conector iPhone</span>
+    </div>
+    <div class="input-group" style="margin-bottom: 0;">
+      <label for="custoConectorIphone">Custo do Conector (R$)</label>
+      <input type="number" id="custoConectorIphone" placeholder="0,00" step="0.01" min="0">
+    </div>
+    <div class="price-display">
+      <span class="price-label">Valor de Venda:</span>
+      <span class="price-value" id="precoConectorIphone">R$ 0,00</span>
+    </div>
+  </div>
+
+  <div class="total-box">
+    <div class="total-label">Valor Total do Orçamento</div>
+    <div class="total-value" id="valorTotal">R$ 0,00</div>
+  </div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
