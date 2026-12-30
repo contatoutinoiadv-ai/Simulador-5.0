@@ -9,7 +9,7 @@ python3 testes/test_auditar_skill.py
 python3 testes/test_consultar_auditoria.py
 ```
 
-Resultado: 8 e 2 testes, todos aprovados. Calibração do varredor em 28 skills públicas (`anthropics/skills` e `vercel-labs/agent-skills`): 15 SEM SINAIS, 12 ATENCAO, 1 GRAVE (`claude-api`, por comentários e exemplos de segurança: falso positivo conhecido e aceito, porque a regra é recusar na dúvida).
+Resultado: 8 e 2 testes, todos aprovados. Calibração do varredor em 29 skills públicas (`anthropics/skills` e `vercel-labs/agent-skills`): 17 SEM SINAIS, 11 ATENCAO, 1 GRAVE (`claude-api`, por comentários e exemplos de segurança: falso positivo conhecido e aceito, porque a regra é recusar na dúvida).
 
 ## Testes de comportamento
 
